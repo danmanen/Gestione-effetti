@@ -1,0 +1,164 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<!-- saved from url=(0068)http://msdn.microsoft.com/workshop/essentials/webmen/select-code.htm -->
+<HTML><HEAD><TITLE>Selection Sample</TITLE>
+<META content="text/html; charset=windows-1252" http-equiv=Content-Type>
+<META content=NOINDEX name=ROBOTS><!--TOOLBAR_START--><!--TOOLBAR_EXEMPT--><!--TOOLBAR_END--><LINK 
+href="Selection Sample_file/IE4.css" rel=STYLESHEET>
+<META content="MSHTML 5.00.2919.6307" name=GENERATOR></HEAD>
+<BODY bgColor=#ffffff link=#000066 text=#000000 topMargin=0 
+vLink=#666666><BR><BR>
+<H4>Select.htm</H4><PRE class=clsCode>&lt;HTML&gt;
+&lt;HEAD&gt;
+&lt;TITLE&gt;Smart Select&lt;/TITLE&gt;
+&lt;STYLE&gt;
+SELECT {behavior:url(Select.htc)}
+&lt;/STYLE&gt;
+&lt;/HEAD&gt;
+
+&lt;BODY&gt;
+
+&lt;SELECT NAME="select1" 
+	STYLE="HEIGHT: 22px; WIDTH: 159px" 
+        id=select1
+        LANGUAGE=javascript&gt;
+&lt;OPTION SELECTED&gt;One&lt;/OPTION&gt;
+&lt;OPTION&gt;Two&lt;/OPTION&gt;
+&lt;OPTION&gt;Three&lt;/OPTION&gt;
+&lt;OPTION&gt;Four&lt;/OPTION&gt;
+&lt;OPTION&gt;Five&lt;/OPTION&gt;
+&lt;OPTION&gt;Six&lt;/OPTION&gt;
+&lt;OPTION&gt;Seven&lt;/OPTION&gt;
+&lt;OPTION&gt;Eight&lt;/OPTION&gt;
+&lt;OPTION&gt;Nine&lt;/OPTION&gt;
+&lt;OPTION&gt;Ten&lt;/OPTION&gt;
+&lt;OPTION&gt;Eleven&lt;/OPTION&gt;
+&lt;OPTION&gt;Twelve&lt;/OPTION&gt;
+&lt;OPTION&gt;Thirteen&lt;/OPTION&gt;
+&lt;OPTION&gt;Fourteen&lt;/OPTION&gt;
+&lt;OPTION&gt;Fifteen&lt;/OPTION&gt;
+&lt;/SELECT&gt;
+
+&lt;SCRIPT FOR=window EVENT=onload LANGUAGE="JavaScript"&gt;
+select1.focus();
+&lt;/SCRIPT&gt;
+&lt;/BODY&gt;
+&lt;/HTML&gt;
+</PRE>
+<H4>Select.htc</H4><PRE class=clsCode>&lt;PUBLIC:COMPONENT&gt;
+&lt;PUBLIC:PROPERTY NAME="timeout" /&gt;
+&lt;PUBLIC:PROPERTY NAME="showStatus" /&gt;
+&lt;PUBLIC:ATTACH EVENT="onkeypress" ONEVENT="return KeyPress();"  /&gt;
+&lt;PUBLIC:ATTACH EVENT="onkeydown" ONEVENT="return KeyDown();" /&gt;
+&lt;PUBLIC:ATTACH EVENT="onfocus" ONEVENT="return OnFocus();" /&gt;
+&lt;PUBLIC:ATTACH EVENT="onblur" ONEVENT="return OnBlur();" /&gt;
+&lt;PUBLIC:ATTACH EVENT="onpropertychange" ONEVENT="return PropertyChange();" /&gt;
+&lt;PUBLIC:EVENT NAME="onchange" ID="mychange"  DISPID="-2147412082" /&gt;
+&lt;SCRIPT LANGUAGE="JScript"&gt;
+// Select.htc -- Add Incremental Search to a &lt;SELECT&gt; 
+// 
+// Last Updated: 4/28/00 by Burt Harris
+//
+var time;					// Time of last keystroke
+var searchString;			// Incremental search accumulator
+var inControl, lastIndex;	// Workaround for TAB when list down
+
+function OnFocus()
+{
+	if (timeout == null)	
+		timeout = 3000;		// Set default timeout if not supplied
+	if (showStatus == null)
+		showStatus = true;	// Set default for showStatus
+	else
+		showStatus = eval(showStatus);
+	time = new Date();		// Initalize timer
+	searchString = "";		// Start at the first character
+	inControl = false;		// Start out not in search mode
+
+	// SOMEDAY: drop down list on receiving focus
+}
+
+function KeyDown()
+{
+	// Keys we don't understand, like Up, Down etc 
+	// mark us as not in incremental search mode
+	if (event.keyCode != 9)		// Tab dosn't effect mode
+		inControl = false;		
+	return true;			
+}
+
+function KeyPress()
+{
+	var i, lasttime = time;	// Save old time
+	time = new Date();		// Note new time
+	inControl = true;		// We are in incremental search mode
+	if (!lasttime)		
+		lasttime = time;	// Only happens when debugging
+	var delta = time.valueOf() - lasttime.valueOf();
+	if (delta &gt; timeout)
+		searchString = "";	// Reset search if too much time
+	// Add the character to the search string
+	searchString = searchString + String.fromCharCode(event.keyCode);
+	if (searchString.length == 1)
+		SearchFor( searchString, 1);	// Normal 1-character search
+	else if (!SearchFor( searchString, 0 )) // Incremental search
+		{ // Incremental search failed, try 1-character search
+		searchString = String.fromCharCode(event.keyCode);
+		SearchFor( searchString, 1 ); 
+		}
+	event.returnValue = false;	// Avoid default handling
+}
+
+function OnBlur()
+{
+	// If we were "in Control" and loose focus, make sure
+	// the item we last selected is still selected.
+	if (inControl &amp;&amp; lastIndex != this.selectedIndex)
+		this.selectedIndex = lastIndex;
+}
+
+function PropertyChange()
+{
+	// This function generates the onchange events that were 
+	// otherwise lost by our defining it as a custom event.
+	if (event.propertyName == "selectedIndex")
+		mychange.fire(createEventObject());
+}
+
+function SearchFor( string, offset )
+{
+	var l = string.length;			// Length of search string
+	var o = this.selectedIndex;		// Original position in list
+	var i = o + offset;				// Current position in list
+	if (i &gt;= this.options.length)
+		i = 0;						// Wrap around if needed
+	if (showStatus)					// Show status information
+		window.status = "Search: " + string;
+	string = string.toLowerCase();	// For case insensitive search
+	do
+	{
+		// Check if the current item matches
+		if (string == this.options[i].innerText.substr(0,l).toLowerCase())
+			return SelectItem(i);		// Success
+		if (++i &gt;= this.options.length)	// Try next position
+			i = 0;						// Wrap around if needed
+	}	while (i != o);					// Keep trying until all tested
+	return false;					// No match found
+}
+
+function SelectItem(index)
+{
+	if (index &gt;= 0 &amp;&amp; index &lt; this.options.length)
+	{
+		lastIndex = index;
+		this.selectedIndex = index;
+	}
+	return true;
+}
+
+&lt;/SCRIPT&gt;  
+&lt;/PUBLIC:COMPONENT&gt;
+</PRE><BR>
+<P><FONT color=black face="MS SANS SERIF" size=1>© <A 
+href="http://msdn.microsoft.com/isapi/gomscom.asp?TARGET=/misc/cpyright.htm" 
+target=_top>2000 Microsoft Corporation. All rights reserved. Terms of 
+use</A>.</FONT> </P></BODY></HTML>

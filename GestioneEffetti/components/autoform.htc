@@ -1,0 +1,43 @@
+<PUBLIC:COMPONENT>
+<PUBLIC:ATTACH EVENT="onsubmit" ONEVENT="checkVal()" />
+
+<PUBLIC:PROPERTY NAME="postcheck" VALUE="1" />
+<PUBLIC:PROPERTY NAME="preExtra" />
+<PUBLIC:PROPERTY NAME="postExtra" />
+
+<PUBLIC:METHOD NAME="checkVal" />
+
+<SCRIPT LANGUAGE="JScript">
+
+function checkFields() {
+	for (i=0;i<elements.length;i++) {
+		if(element[i].className=="in")
+			switch (element[i].isValid) {
+			case "1": break;
+			case "0": 
+				element[i].focus();
+				return false; 
+				break;
+			case "-1": 
+			default  : 
+				if (element[i].checkVal("sub")==false) {
+					element[i].focus();
+					return false;
+				}
+				break;
+			}
+	}
+	return true;
+}
+
+function checkVal() {
+	if (postcheck==1) {
+		var xfunc;
+		if (typeof(preExtra)=="function") { xfunc = eval(preExtra); if (!xfunc()) event.returnValue=false; return;}		
+		if (!checkFields())	{ event.returnValue=false; return; }
+		if (typeof(postExtra)=="function") { xfunc = eval(postExtra); if (!xfunc()) event.returnValue=false; return; }		
+	}
+}
+
+</SCRIPT>
+</PUBLIC:COMPONENT>

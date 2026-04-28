@@ -1,0 +1,141 @@
+<PUBLIC:COMPONENT>
+
+<PUBLIC:ATTACH EVENT="ondocumentready" ONEVENT="init()" />
+
+<PUBLIC:PROPERTY NAME="val" VALUE="0" />
+
+<PUBLIC:PROPERTY NAME="req" VALUE="0" />
+<PUBLIC:PROPERTY NAME="isValid" VALUE="-1" />
+<PUBLIC:PROPERTY NAME="startChk" VALUE="0" />
+<PUBLIC:PROPERTY NAME="blurChk" VALUE="2"/>  <!-- 0=no check 1=check 2=check, no message --> 
+
+<PUBLIC:PROPERTY NAME="label" VALUE="" />   
+<PUBLIC:PROPERTY NAME="divi" VALUE="LIT" />
+
+<PUBLIC:EVENT NAME="onafterblur" ID="ev1"/>
+
+<PUBLIC:METHOD NAME="checkVal" />
+<PUBLIC:METHOD NAME="isEmpty" />
+
+<SCRIPT LANGUAGE="JScript">
+var initd = false;
+var errMex = new Array();
+errMex["dat"] = "la data inserita non e' valida.";
+errMex["num"] = "il numero inserito non e' valido.";
+errMex["pos"] = "il numero inserito non e' valido.";
+errMex["cur"] = "la valuta inserita non e' valida.";
+errMex["txt"] = "il testo inserito contiene caratteri non validi.";
+errMex["per"] = "la percentuale inserita non e' valida.";
+errMex["emp"] = "questo campo non puo' essere lasciato vuoto."
+
+function setBlurChk(v) { 
+	if (v>=1) attachEvent("onblur",checkValBlur); 
+	else detachEvent("onblur",checkValBlur) ;
+	blurChk = v; 
+}
+
+function val_dat(){
+	var re = new RegExp("^[0-9]{1,2}/[0-9]{1,2}$");
+	if (re.exec(value) != null) value += "/" + new Date().getFullYear() ; 
+	var re = new RegExp("^([0-9]{1,2})/([0-9]{1,2})/([0-9]{1,4})$");
+	if (re.exec(value) != null) {
+		var g=RegExp.$1; var m=RegExp.$2; var a=RegExp.$3;
+		if (g.length==1) g="0"+g;
+		if (m.length==1) m="0"+m;
+		if (a.length<4) a=((a<60)?"200":"199").substring(0,4-a.length)+a;
+		value = g + "/" + m + "/" + a;
+		if (a < 2100 && a > 1900 && g < 32 && g > 0) {                                    
+		    if (m == 1 || m == 3 || m == 5 || m == 7 || m == 8 || m == 10 || m == 12) return true;  
+		    else if ((m == 4 || m == 6 || m == 9 || m == 11) && g != 31) return true;    
+							else if ((m == 2 && g == 29 && (a%4) == 0) || (m == 2 && g < 29)) return true;  
+		}
+	}
+
+	return false;
+}
+
+function val_num() {
+	var re = /[^0-9]+/;
+	return (re.exec(value) == null);
+}
+
+function val_pos() {
+	var re = /[^0-9]+/;
+	return ((re.exec(value) == null) && (value > 0));
+}
+
+function val_cur()
+{
+	var re = (getDivi() == "LIT") ? /[^0-9]+/ : /[^0-9,]+|,.*,|^,/ ;
+	return (re.exec(value) == null);
+}
+
+function val_per() {
+	var re = /[^0-9,]+|,.*,|^,/ ;
+	return (re.exec(value) == null) ;
+}
+
+function val_txt()
+{
+	var re = /[^ \t\n\rA-Z0-9a-z_\.\$\'\-\/\\\?\!\:\,\(\)\%£=\#\*\[\]\&\@\;¿¡¬√ƒ≈∆«»… ÀÃÕŒœ–—“”‘’÷ÿŸ⁄€‹›ﬁﬂ‡·‚„‰ÂÊÁËÈÍÎÏÌÓÔÒÚÛÙıˆ¯˘˙˚¸˝˛\^]+/;
+	return (re.exec(value) == null);
+}
+
+function isEmpty() { return (value.length==0); }
+
+function showErr(type,extra) { 
+	var emex = ((label.length==0) ? "" : label+" : ") + 
+						errMex[type] + 
+            ((typeof(extra)=="undefined")?"":extra);
+            
+	if (initd) alert(emex);
+}
+
+function getDivi() { return ( (typeof(divi)=="string")?divi:divi.value) }
+
+function sValid(isV) { 
+	style.backgroundColor = (isV)?"white":"red";
+	style.color = (isV)?"black":"white";
+	isValid = isV;
+}
+
+function checkValBlur() { 
+	var res = checkValEx({ev:'blur'}); 
+	oEvent = createEventObject();
+  ev1.fire (oEvent);
+  return res;
+}
+function checkVal(opts) { return checkValEx(((arguments.length==0)?{}:opts)); }
+function checkValEx(opts) {
+	if (isEmpty()) {
+		if (req==1) {
+			sValid(false);
+			if (!opts.nomsg && (opts.ev!="blur" || blurChk!=2)) showErr("emp"); 
+			return false;
+		}
+	}
+	else {
+		isValid = eval("val_" + val + "()");
+		sValid(isValid);
+		if (!isValid) { 
+			err_detail = ((val=="cur") ? (" Divisa: "+ getDivi()) : "");
+			if (!opts.nomsg && (opts.ev!="blur" || blurChk!=2)) showErr(val,err_detail);
+			return false;
+		}
+	}   
+	return true;
+}
+
+function init() { 
+	switch (val) {
+		case "cur" : if (divi!="LIT" && divi!="EUR") divi = element.document.all[divi]; break;
+		case "dat" : maxLength = 10; break;
+		case "per" : maxLength = 8; break;
+	}		
+	
+	if (startChk==1) checkVal("start"); 
+	setBlurChk(blurChk);
+	initd = true;
+}
+</SCRIPT>
+</PUBLIC:COMPONENT>

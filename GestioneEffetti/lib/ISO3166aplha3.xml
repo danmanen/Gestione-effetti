@@ -1,0 +1,494 @@
+<ROOT>
+<Country Alpha3="ABW" Name="Aruba">
+</Country>
+<Country Alpha3="AFG" Name="Afghanistan">
+</Country>
+<Country Alpha3="AGO" Name="Angola">
+</Country>
+<Country Alpha3="AIA" Name="Anguilla">
+</Country>
+<Country Alpha3="ALA" Name="Aland Islands">
+</Country>
+<Country Alpha3="ALB" Name="Albania">
+</Country>
+<Country Alpha3="AND" Name="Andorra">
+</Country>
+<Country Alpha3="ANT" Name="Netherlands Antilles">
+</Country>
+<Country Alpha3="ARE" Name="United Arab Emirates">
+</Country>
+<Country Alpha3="ARG" Name="Argentina">
+</Country>
+<Country Alpha3="ARM" Name="Armenia">
+</Country>
+<Country Alpha3="ASM" Name="American Samoa">
+</Country>
+<Country Alpha3="ATA" Name="Antarctica">
+</Country>
+<Country Alpha3="ATF" Name="French Southern Territories">
+</Country>
+<Country Alpha3="ATG" Name="Antigua and Barbuda">
+</Country>
+<Country Alpha3="AUS" Name="Australia">
+</Country>
+<Country Alpha3="AUT" Name="Austria">
+</Country>
+<Country Alpha3="AZE" Name="Azerbaijan">
+</Country>
+<Country Alpha3="BDI" Name="Burundi">
+</Country>
+<Country Alpha3="BEL" Name="Belgium">
+</Country>
+<Country Alpha3="BEN" Name="Benin">
+</Country>
+<Country Alpha3="BFA" Name="BurkinaFaso">
+</Country>
+<Country Alpha3="BGD" Name="Bangladesh">
+</Country>
+<Country Alpha3="BGR" Name="Bulgaria">
+</Country>
+<Country Alpha3="BHR" Name="Bahrain">
+</Country>
+<Country Alpha3="BHS" Name="Bahamas">
+</Country>
+<Country Alpha3="BIH" Name="Bosnia and Herzegovina">
+</Country>
+<Country Alpha3="BLM" Name="Saint Barthelemy">
+</Country>
+<Country Alpha3="BLR" Name="Belarus">
+</Country>
+<Country Alpha3="BLZ" Name="Belize">
+</Country>
+<Country Alpha3="BMU" Name="Bermuda">
+</Country>
+<Country Alpha3="BOL" Name="Bolivia">
+</Country>
+<Country Alpha3="BRA" Name="Brazil">
+</Country>
+<Country Alpha3="BRB" Name="Barbados">
+</Country>
+<Country Alpha3="BRN" Name="Brunei Darussalam">
+</Country>
+<Country Alpha3="BTN" Name="Bhutan">
+</Country>
+<Country Alpha3="BVT" Name="Bouvet Island">
+</Country>
+<Country Alpha3="BWA" Name="Botswana">
+</Country>
+<Country Alpha3="CAF" Name="Central African Republic">
+</Country>
+<Country Alpha3="CAN" Name="Canada">
+</Country>
+<Country Alpha3="CCK" Name="Cocos (Keeling) Islands">
+</Country>
+<Country Alpha3="CHE" Name="Switzerland">
+</Country>
+<Country Alpha3="CHL" Name="Chile">
+</Country>
+<Country Alpha3="CHN" Name="China">
+</Country>
+<Country Alpha3="CIV" Name="Cote d'Ivoire">
+</Country>
+<Country Alpha3="CMR" Name="Cameroon">
+</Country>
+<Country Alpha3="COD" Name="Congo, the Democratic Republic of the">
+</Country>
+<Country Alpha3="COG" Name="Congo">
+</Country>
+<Country Alpha3="COK" Name="Cook Islands">
+</Country>
+<Country Alpha3="COL" Name="Colombia">
+</Country>
+<Country Alpha3="COM" Name="Comoros">
+</Country>
+<Country Alpha3="CPV" Name="Cape Verde">
+</Country>
+<Country Alpha3="CRI" Name="Costa Rica">
+</Country>
+<Country Alpha3="CUB" Name="Cuba">
+</Country>
+<Country Alpha3="CXR" Name="Christmas Island">
+</Country>
+<Country Alpha3="CYM" Name="Cayman Islands">
+</Country>
+<Country Alpha3="CYP" Name="Cyprus">
+</Country>
+<Country Alpha3="CZE" Name="Czech Republic">
+</Country>
+<Country Alpha3="DEU" Name="Germany">
+</Country>
+<Country Alpha3="DJI" Name="Djibouti">
+</Country>
+<Country Alpha3="DMA" Name="Dominica">
+</Country>
+<Country Alpha3="DNK" Name="Denmark">
+</Country>
+<Country Alpha3="DOM" Name="Dominican Republic">
+</Country>
+<Country Alpha3="DZA" Name="Algeria">
+</Country>
+<Country Alpha3="ECU" Name="Ecuador">
+</Country>
+<Country Alpha3="EGY" Name="Egypt">
+</Country>
+<Country Alpha3="ERI" Name="Eritrea">
+</Country>
+<Country Alpha3="ESH" Name="Western Sahara">
+</Country>
+<Country Alpha3="ESP" Name="Spain">
+</Country>
+<Country Alpha3="EST" Name="Estonia">
+</Country>
+<Country Alpha3="ETH" Name="Ethiopia">
+</Country>
+<Country Alpha3="FIN" Name="Finland">
+</Country>
+<Country Alpha3="FJI" Name="Fiji">
+</Country>
+<Country Alpha3="FLK" Name="Falkland Islands (Malvinas)">
+</Country>
+<Country Alpha3="FRA" Name="France">
+</Country>
+<Country Alpha3="FRO" Name="Faroe Islands">
+</Country>
+<Country Alpha3="FSM" Name="Micronesia, Federated States of">
+</Country>
+<Country Alpha3="GAB" Name="Gabon">
+</Country>
+<Country Alpha3="GBR" Name="United Kingdom">
+</Country>
+<Country Alpha3="GEO" Name="Georgia">
+</Country>
+<Country Alpha3="GGY" Name="Guernsey">
+</Country>
+<Country Alpha3="GHA" Name="Ghana">
+</Country>
+<Country Alpha3="GIN" Name="Guinea">
+</Country>
+<Country Alpha3="GIB" Name="Gibraltar">
+</Country>
+<Country Alpha3="GLP" Name="Guadeloupe">
+</Country>
+<Country Alpha3="GMB" Name="Gambia">
+</Country>
+<Country Alpha3="GNB" Name="Guinea-Bissau">
+</Country>
+<Country Alpha3="GNQ" Name="Equatorial Guinea">
+</Country>
+<Country Alpha3="GRC" Name="Greece">
+</Country>
+<Country Alpha3="GRD" Name="Grenada">
+</Country>
+<Country Alpha3="GRL" Name="Greenland">
+</Country>
+<Country Alpha3="GTM" Name="Guatemala">
+</Country>
+<Country Alpha3="GUF" Name="French Guiana">
+</Country>
+<Country Alpha3="GUM" Name="Guam">
+</Country>
+<Country Alpha3="GUY" Name="Guyana">
+</Country>
+<Country Alpha3="HKG" Name="Hong Kong">
+</Country>
+<Country Alpha3="HMD" Name="Heard Island and McDonald Islands">
+</Country>
+<Country Alpha3="HND" Name="Honduras">
+</Country>
+<Country Alpha3="HRV" Name="Croatia">
+</Country>
+<Country Alpha3="HTI" Name="Haiti">
+</Country>
+<Country Alpha3="HUN" Name="Hungary">
+</Country>
+<Country Alpha3="IDN" Name="Indonesia">
+</Country>
+<Country Alpha3="IMN" Name="Isle of Man">
+</Country>
+<Country Alpha3="IND" Name="India">
+</Country>
+<Country Alpha3="IOT" Name="British Indian Ocean Territory">
+</Country>
+<Country Alpha3="IRL" Name="Ireland">
+</Country>
+<Country Alpha3="IRN" Name="Iran, Islamic Republic of">
+</Country>
+<Country Alpha3="IRQ" Name="Iraq">
+</Country>
+<Country Alpha3="ISL" Name="Iceland">
+</Country>
+<Country Alpha3="ISR" Name="Israel">
+</Country>
+<Country Alpha3="ITA" Name="Italy">
+</Country>
+<Country Alpha3="JAM" Name="Jamaica">
+</Country>
+<Country Alpha3="JEY" Name="Jersey">
+</Country>
+<Country Alpha3="JOR" Name="Jordan">
+</Country>
+<Country Alpha3="JPN" Name="Japan">
+</Country>
+<Country Alpha3="KAZ" Name="Kazakhstan">
+</Country>
+<Country Alpha3="KEN" Name="Kenya">
+</Country>
+<Country Alpha3="KGZ" Name="Kyrgyzstan">
+</Country>
+<Country Alpha3="KHM" Name="Cambodia">
+</Country>
+<Country Alpha3="KIR" Name="Kiribati">
+</Country>
+<Country Alpha3="KNA" Name="Saint Kitts and Nevis">
+</Country>
+<Country Alpha3="KOR" Name="Korea, Republic of">
+</Country>
+<Country Alpha3="KWT" Name="Kuwait">
+</Country>
+<Country Alpha3="LAO" Name="Lao People's Democratic Republic">
+</Country>
+<Country Alpha3="LBN" Name="Lebanon">
+</Country>
+<Country Alpha3="LBR" Name="Liberia">
+</Country>
+<Country Alpha3="LBY" Name="Libyan Arab Jamahiriya">
+</Country>
+<Country Alpha3="LCA" Name="Saint Lucia">
+</Country>
+<Country Alpha3="LIE" Name="Liechtenstein">
+</Country>
+<Country Alpha3="LKA" Name="Sri Lanka">
+</Country>
+<Country Alpha3="LSO" Name="Lesotho">
+</Country>
+<Country Alpha3="LTU" Name="Lithuania">
+</Country>
+<Country Alpha3="LUX" Name="Luxembourg">
+</Country>
+<Country Alpha3="LVA" Name="Latvia">
+</Country>
+<Country Alpha3="MAC" Name="Macao">
+</Country>
+<Country Alpha3="MAF" Name="Saint Martin (French part)">
+</Country>
+<Country Alpha3="MAR" Name="Morocco">
+</Country>
+<Country Alpha3="MCO" Name="Monaco">
+</Country>
+<Country Alpha3="MDA" Name="Moldova" field_2=" Republic of">
+</Country>
+<Country Alpha3="MDG" Name="Madagascar">
+</Country>
+<Country Alpha3="MDV" Name="Maldives">
+</Country>
+<Country Alpha3="MEX" Name="Mexico">
+</Country>
+<Country Alpha3="MHL" Name="Marshall Islands">
+</Country>
+<Country Alpha3="MKD" Name="Macedonia, the former Yugoslav Republic of">
+</Country>
+<Country Alpha3="MLI" Name="Mali">
+</Country>
+<Country Alpha3="MLT" Name="Malta">
+</Country>
+<Country Alpha3="MMR" Name="Myanmar">
+</Country>
+<Country Alpha3="MNE" Name="Montenegro">
+</Country>
+<Country Alpha3="MNG" Name="Mongolia">
+</Country>
+<Country Alpha3="MNP" Name="Northern Mariana Islands">
+</Country>
+<Country Alpha3="MOZ" Name="Mozambique">
+</Country>
+<Country Alpha3="MRT" Name="Mauritania">
+</Country>
+<Country Alpha3="MSR" Name="Montserrat">
+</Country>
+<Country Alpha3="MTQ" Name="Martinique">
+</Country>
+<Country Alpha3="MUS" Name="Mauritius">
+</Country>
+<Country Alpha3="MWI" Name="Malawi">
+</Country>
+<Country Alpha3="MYS" Name="Malaysia">
+</Country>
+<Country Alpha3="MYT" Name="Mayotte">
+</Country>
+<Country Alpha3="NAM" Name="Namibia">
+</Country>
+<Country Alpha3="NCL" Name="New Caledonia">
+</Country>
+<Country Alpha3="NER" Name="Niger">
+</Country>
+<Country Alpha3="NFK" Name="Norfolk Island">
+</Country>
+<Country Alpha3="NGA" Name="Nigeria">
+</Country>
+<Country Alpha3="NIC" Name="Nicaragua">
+</Country>
+<Country Alpha3="NOR" Name="Norway">
+</Country>
+<Country Alpha3="NIU" Name="Niue">
+</Country>
+<Country Alpha3="NLD" Name="Netherlands">
+</Country>
+<Country Alpha3="NPL" Name="Nepal">
+</Country>
+<Country Alpha3="NRU" Name="Nauru">
+</Country>
+<Country Alpha3="NZL" Name="New Zealand">
+</Country>
+<Country Alpha3="OMN" Name="Oman">
+</Country>
+<Country Alpha3="PAK" Name="Pakistan">
+</Country>
+<Country Alpha3="PAN" Name="Panama">
+</Country>
+<Country Alpha3="PCN" Name="Pitcairn">
+</Country>
+<Country Alpha3="PER" Name="Peru">
+</Country>
+<Country Alpha3="PHL" Name="Philippines">
+</Country>
+<Country Alpha3="PLW" Name="Palau">
+</Country>
+<Country Alpha3="PNG" Name="Papua New Guinea">
+</Country>
+<Country Alpha3="POL" Name="Poland">
+</Country>
+<Country Alpha3="PRI" Name="Puerto Rico">
+</Country>
+<Country Alpha3="PRK" Name="Korea, Democratic People's Republic of">
+</Country>
+<Country Alpha3="PRT" Name="Portugal">
+</Country>
+<Country Alpha3="PRY" Name="Paraguay">
+</Country>
+<Country Alpha3="PSE" Name="Palestinian Territory, Occupied">
+</Country>
+<Country Alpha3="PYF" Name="French Polynesia">
+</Country>
+<Country Alpha3="QAT" Name="Qatar">
+</Country>
+<Country Alpha3="REU" Name="Reunion">
+</Country>
+<Country Alpha3="ROU" Name="Romania">
+</Country>
+<Country Alpha3="RUS" Name="Russian Federation">
+</Country>
+<Country Alpha3="RWA" Name="Rwanda">
+</Country>
+<Country Alpha3="SAU" Name="Saudi Arabia">
+</Country>
+<Country Alpha3="SDN" Name="Sudan">
+</Country>
+<Country Alpha3="SEN" Name="Senegal">
+</Country>
+<Country Alpha3="SGP" Name="Singapore">
+</Country>
+<Country Alpha3="SGS" Name="South Georgia and the South Sandwich Islands">
+</Country>
+<Country Alpha3="SHN" Name="Saint Helena">
+</Country>
+<Country Alpha3="SJM" Name="Svalbard and Jan Mayen">
+</Country>
+<Country Alpha3="SLB" Name="Solomon Islands">
+</Country>
+<Country Alpha3="SLE" Name="Sierra Leone">
+</Country>
+<Country Alpha3="SLV" Name="El Salvador">
+</Country>
+<Country Alpha3="SMR" Name="San Marino">
+</Country>
+<Country Alpha3="SOM" Name="Somalia">
+</Country>
+<Country Alpha3="SPM" Name="Saint Pierre and Miquelon">
+</Country>
+<Country Alpha3="SRB" Name="Serbia">
+</Country>
+<Country Alpha3="STP" Name="Sao Tome and Principe">
+</Country>
+<Country Alpha3="SUR" Name="Suriname">
+</Country>
+<Country Alpha3="SVK" Name="Slovakia">
+</Country>
+<Country Alpha3="SVN" Name="Slovenia">
+</Country>
+<Country Alpha3="SWE" Name="Sweden">
+</Country>
+<Country Alpha3="SWZ" Name="Swaziland">
+</Country>
+<Country Alpha3="SYC" Name="Seychelles">
+</Country>
+<Country Alpha3="SYR" Name="Syrian Arab Republic">
+</Country>
+<Country Alpha3="TCA" Name="Turks and Caicos Islands">
+</Country>
+<Country Alpha3="TCD" Name="Chad">
+</Country>
+<Country Alpha3="TGO" Name="Togo">
+</Country>
+<Country Alpha3="THA" Name="Thailand">
+</Country>
+<Country Alpha3="TJK" Name="Tajikistan">
+</Country>
+<Country Alpha3="TKL" Name="Tokelau">
+</Country>
+<Country Alpha3="TKM" Name="Turkmenistan">
+</Country>
+<Country Alpha3="TLS" Name="Timor-Leste">
+</Country>
+<Country Alpha3="TON" Name="Tonga">
+</Country>
+<Country Alpha3="TTO" Name="Trinidad and Tobago">
+</Country>
+<Country Alpha3="TUN" Name="Tunisia">
+</Country>
+<Country Alpha3="TUR" Name="Turkey">
+</Country>
+<Country Alpha3="TUV" Name="Tuvalu">
+</Country>
+<Country Alpha3="TWN" Name="Taiwan, Province of China">
+</Country>
+<Country Alpha3="TZA" Name="Tanzania, United Republic of">
+</Country>
+<Country Alpha3="UGA" Name="Uganda">
+</Country>
+<Country Alpha3="UKR" Name="Ukraine">
+</Country>
+<Country Alpha3="UMI" Name="United States Minor Outlying Islands">
+</Country>
+<Country Alpha3="URY" Name="Uruguay">
+</Country>
+<Country Alpha3="USA" Name="United States">
+</Country>
+<Country Alpha3="UZB" Name="Uzbekistan">
+</Country>
+<Country Alpha3="VAT" Name="Holy See (Vatican City State)">
+</Country>
+<Country Alpha3="VCT" Name="Saint Vincent and the Grenadines">
+</Country>
+<Country Alpha3="VEN" Name="Venezuela">
+</Country>
+<Country Alpha3="VGB" Name="Virgin Islands, British">
+</Country>
+<Country Alpha3="VIR" Name="Virgin Islands, U.S.">
+</Country>
+<Country Alpha3="VNM" Name="Viet Nam">
+</Country>
+<Country Alpha3="VUT" Name="Vanuatu">
+</Country>
+<Country Alpha3="WLF" Name="Wallis and Futuna">
+</Country>
+<Country Alpha3="WSM" Name="Samoa">
+</Country>
+<Country Alpha3="YEM" Name="Yemen">
+</Country>
+<Country Alpha3="ZAF" Name="South Africa">
+</Country>
+<Country Alpha3="ZMB" Name="Zambia">
+</Country>
+<Country Alpha3="ZWE" Name="Zimbabwe">
+</Country>
+</ROOT>

@@ -1,0 +1,65 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2013
+VisualStudioVersion = 12.0.21005.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "GestioneEffetti", "GestioneEffetti\", "{9B718670-1C3F-434F-97B5-655CCFFD1E49}"
+	ProjectSection(WebsiteProperties) = preProject
+		SccProjectName = ""
+		SccAuxPath = ""
+		SccLocalPath = ""
+		SccProvider = ""
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv2.0"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_61682"
+		Debug.AspNetCompiler.PhysicalPath = "GestioneEffetti\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_61682\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_61682"
+		Release.AspNetCompiler.PhysicalPath = "GestioneEffetti\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_61682\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "61682"
+		SlnRelativePath = "GestioneEffetti\"
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UTILS", "UTILS", "{DD1764C7-FD91-4B7D-99B7-93395794A847}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x86 = Debug|x86
+		preProduzione|Any CPU = preProduzione|Any CPU
+		preProduzione|x86 = preProduzione|x86
+		produzione|Any CPU = produzione|Any CPU
+		produzione|x86 = produzione|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9B718670-1C3F-434F-97B5-655CCFFD1E49}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B718670-1C3F-434F-97B5-655CCFFD1E49}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B718670-1C3F-434F-97B5-655CCFFD1E49}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{9B718670-1C3F-434F-97B5-655CCFFD1E49}.Debug|x86.Build.0 = Debug|Any CPU
+		{9B718670-1C3F-434F-97B5-655CCFFD1E49}.preProduzione|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B718670-1C3F-434F-97B5-655CCFFD1E49}.preProduzione|Any CPU.Build.0 = Debug|Any CPU
+		{9B718670-1C3F-434F-97B5-655CCFFD1E49}.preProduzione|x86.ActiveCfg = Debug|Any CPU
+		{9B718670-1C3F-434F-97B5-655CCFFD1E49}.preProduzione|x86.Build.0 = Debug|Any CPU
+		{9B718670-1C3F-434F-97B5-655CCFFD1E49}.produzione|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B718670-1C3F-434F-97B5-655CCFFD1E49}.produzione|Any CPU.Build.0 = Debug|Any CPU
+		{9B718670-1C3F-434F-97B5-655CCFFD1E49}.produzione|x86.ActiveCfg = Debug|Any CPU
+		{9B718670-1C3F-434F-97B5-655CCFFD1E49}.produzione|x86.Build.0 = Debug|Any CPU
+		{9B718670-1C3F-434F-97B5-655CCFFD1E49}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B718670-1C3F-434F-97B5-655CCFFD1E49}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{9B718670-1C3F-434F-97B5-655CCFFD1E49}.Release|x86.ActiveCfg = Debug|Any CPU
+		{9B718670-1C3F-434F-97B5-655CCFFD1E49}.Release|x86.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,30 @@
+<script src="/lib/lib_script_common.js"></script>
+<script src="/lib/lib_date2.js"></script>
+<script>
+  Array.prototype.have = new Function("v","for (var i=0;i<this.length;i++) if (this[i]==v) return true; return false;");
+
+	function doit() {
+		var d = a('in').value.readFlat().addMonths(parseInt(a('mnt').value),radioSel(a('dt_mode')).value).disp("[G] [M] [AA]");
+		a('out').value = d;			
+	}
+	function chk() { 
+		var i,sop,el = a('in');
+		if (el.isValid==-1 || !el.isValid) sop = [];
+		else eval(el.value.readFlat().disp("sop = availmodes([G],[M])"));
+		var ops = ["D","E","T"];
+		for (i=0;i<ops.length;i++) a('dm_'+ops[i]).disabled = true;
+		for (i=0;i<sop.length;i++) a('dm_'+sop[i]).disabled = false; 
+		if (sop.length>0) a('dm_'+sop[0]).checked=true;
+	}
+</script>
+<link rel="stylesheet" type="text/css" href="/effetti_style.css">
+<body>
+<form>
+	<input type="text" class="in" val="dat" name="in" onafterblur="chk()" value="12/01/2004" label="foo"> + <input type="text" name="mnt" size="2" value="2"> mesi <br>
+	<input type="radio" name="dt_mode" id="dm_D" value="D" CHECKED> Data fissa<br>
+	<input type="radio" name="dt_mode" id="dm_E" value="E"> Fine mese<br>
+	<input type="radio" name="dt_mode" id="dm_T" value="T"> 30 del mese<br>
+	<input type="text" name="out" value=""> <br>
+	<input type="button" name="confme" value="Conferma" onclick="doit()">  
+</form>
+</body>

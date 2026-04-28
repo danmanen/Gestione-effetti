@@ -1,0 +1,199 @@
+@page {
+  size: 7in 9.25in;
+  margin: 27mm 16mm 27mm 16mm;
+}
+
+A {	color : #009966; }
+A:hover {	color : blue; }
+
+BODY {
+	text-align : center;
+	margin: 3px;
+	margin-top: 0px;
+}
+
+BODY,TD {
+	font-family : Tahoma, Arial, Helvetica, sans-serif;
+	color : Black;
+	font-size : 10pt;
+}
+
+TD { vertical-align:top; }
+
+H2,H4 {
+	width : 100%;
+	text-align : center;
+	margin-bottom : 8px;
+	margin-top : 0px;
+	border-top : 1px solid black;
+	border-bottom : 1px solid black;
+} 
+
+H2 {	font-size : 18pt; } 
+H4 {	font-size : 12pt; } 
+
+/*  Tabella di riepilogo dati - tipo APPC cmd S */
+
+TABLE.riepilogo {
+	border : 2px solid Black;
+	border-collapse : collapse;
+}
+
+TABLE.riepilogo TH {
+	font-size : 12pt;
+	border-bottom : 1px solid black;
+	border-top : 1px solid black;
+	padding : 3px;
+}
+
+TABLE.riepilogo COL {
+	padding-left : 3px;
+	padding-right : 5px;
+}
+
+TABLE.riepilogo TD {
+	padding-top : 2px ;
+	padding-bottom : 2px ;
+	border-bottom : 1px solid #B1C1CF;
+	white-space: nowrap;
+	border-right : 1px solid #B1C1CF;
+}
+
+TABLE.riepilogo COL.t {
+	font-weight: bold;
+}
+
+/* tabella di lista dati - tipo APPC cmd M */
+
+TABLE.lista {
+	border : 2px solid Black;
+	border-collapse : collapse;
+}
+
+TABLE.lista THEAD {
+	text-align: center;
+}
+
+TABLE.lista TR.ttl TH {
+	font-size : 12pt;
+	border-bottom : 1px solid Black;
+	padding : 3px;
+}
+
+TABLE.lista TR.hdr TD {
+	font-size : 10pt;      
+	border-bottom : 1px solid Black;
+	padding : 3px;
+	text-align: center;
+	font-weight: bold;
+}
+
+TABLE.lista TD {
+	padding-left : 3px;
+	padding-right : 3px;
+	border-right : 1px solid gray;
+	white-space: nowrap;
+}
+
+TABLE.lista TD.buttonbox, TABLE.lista TD.buttonbox TD {
+	padding: 2px, 3px, 2px, 3px;
+	white-space: nowrap;
+}
+
+
+/* allineamenti a seconda del tipo di dato o assoluti */
+
+.fDat, .fId, .fFlag { text-align : center; }
+.fCur, .fNum, .fPer { text-align : right; }
+.fTxt { text-align : left; }
+
+.aC { text-align : center; }
+.aR { text-align : right; }
+.aL { text-align : left; }
+.nw { white-space : nowrap; }
+
+/* box da utilizzare in fondo alle table per inserire pulsanti etc. */
+
+TD.buttonbox  {
+	border-top : 1px solid black;
+	padding-top : 0px;
+	padding-bottom : 0px;
+	white-space : nowrap;
+}
+
+TD.buttonbox TABLE {
+	border-collapse: collapse; 
+	border: 0px;
+	padding: 0px;
+}
+
+TD.buttonbox TD {
+	border: 0px; 
+}
+
+
+/* box da utilizzare come "message/alert box" - molto evidente. */
+TABLE.alert {
+	border : 2px solid black;
+	width : 100%;
+}
+
+TABLE.alert TD {
+	color : white;
+	font-weight : bold;
+	text-align : center;
+}
+
+/*------------*/
+
+FORM { 	margin-bottom : 2px; }
+/* tabella di listaSmall dati - tipo APPC cmd M */
+
+TABLE.listaSmall {
+	background-color : #D0D8E0;
+	border : 2px solid Black;
+	border-collapse : collapse;
+}
+
+TABLE.listaSmall THEAD {
+	text-align: center;
+}
+
+TABLE.listaSmall TR.ttl TH {
+	font-size : 10pt;
+	background-color : #D6D1C5;
+	border-bottom : 1px solid Black;
+	padding : 3px;
+}
+
+TABLE.listaSmall TR.hdr TD {
+	background-color : #B1C1CF;
+	font-size : 8pt;      
+	border-bottom : 1px solid Black;
+	padding : 3px;
+	text-align: center;
+	font-style: italic;
+	font-weight: bold;
+}
+
+TABLE.listaSmall TD {
+	padding-left : 3px;
+	padding-right : 3px;
+	border-right : 1px solid gray;
+	white-space: nowrap;
+	font-size : 9pt;
+}
+
+TABLE.listaSmall TD.hdr {
+	background-color : #D6D1C5;
+	font-weight:bold;
+	white-space: nowrap;
+	border-bottom:1px solid gray;
+	border-top:1px solid gray;
+}
+
+
+TABLE.listaSmall TD.buttonbox, TABLE.listaSmall TD.buttonbox TD {
+	padding: 2px, 3px, 2px, 3px;
+	white-space: nowrap;
+}

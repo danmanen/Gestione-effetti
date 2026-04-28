@@ -1,0 +1,63 @@
+CREATE TABLE [decDISTtipo] (
+	[codice] [char] (1) NOT NULL ,
+	[decodifica] [varchar] (25) NULL 
+) ON [PRIMARY];
+GO
+
+INSERT INTO [decDISTtipo] ([decodifica],[codice]) VALUES ('Accompagnamento','A');
+INSERT INTO [decDISTtipo] ([decodifica],[codice]) VALUES ('Presentazione','B');
+INSERT INTO [decDISTtipo] ([decodifica],[codice]) VALUES ('Reso','C');
+INSERT INTO [decDISTtipo] ([decodifica],[codice]) VALUES ('Richiamo','D');
+INSERT INTO [decDISTtipo] ([decodifica],[codice]) VALUES ('Contabile','E');
+
+CREATE TABLE [decDISTstato] (
+	[codice] [char] (1) NOT NULL ,
+	[decodifica] [varchar] (25) NULL 
+) ON [PRIMARY];
+GO
+
+INSERT INTO [decDISTstato] ([decodifica],[codice]) VALUES ('In Preparazione','A');
+INSERT INTO [decDISTstato] ([decodifica],[codice]) VALUES ('Completata','B');
+INSERT INTO [decDISTstato] ([decodifica],[codice]) VALUES ('In Viaggio','C');
+INSERT INTO [decDISTstato] ([decodifica],[codice]) VALUES ('Ricevuta','D');
+INSERT INTO [decDISTstato] ([decodifica],[codice]) VALUES ('Presentata','E');
+INSERT INTO [decDISTstato] ([decodifica],[codice]) VALUES ('Archiviata','F');
+           
+CREATE TABLE [decEFFtipo] (
+	[codice] [char] (1) NOT NULL ,
+	[decodifica] [varchar] (25) NULL 
+) ON [PRIMARY];
+GO
+
+INSERT INTO [decEFFtipo] ([decodifica],[codice]) VALUES ('A Vista','A');
+INSERT INTO [decEFFtipo] ([decodifica],[codice]) VALUES ('A Scadenza','B');
+INSERT INTO [decEFFtipo] ([decodifica],[codice]) VALUES ('A Garanzia','C');
+
+CREATE TABLE [decEFFstato] (
+	[codice] [char] (1) NOT NULL ,
+	[decodifica] [varchar] (25) NULL 
+) ON [PRIMARY];
+GO
+
+INSERT INTO [decEFFstato] ([decodifica],[codice]) VALUES ('Caricato','A');
+INSERT INTO [decEFFstato] ([decodifica],[codice]) VALUES ('Inviato','B');
+INSERT INTO [decEFFstato] ([decodifica],[codice]) VALUES ('Archiviato','C');
+INSERT INTO [decEFFstato] ([decodifica],[codice]) VALUES ('Presentato','D');
+INSERT INTO [decEFFstato] ([decodifica],[codice]) VALUES ('Stornato','E');
+INSERT INTO [decEFFstato] ([decodifica],[codice]) VALUES ('Richiamato','F');
+INSERT INTO [decEFFstato] ([decodifica],[codice]) VALUES ('Insoluto','G');
+INSERT INTO [decEFFstato] ([decodifica],[codice]) VALUES ('Protestato','H');
+INSERT INTO [decEFFstato] ([decodifica],[codice]) VALUES ('Regolato','I');
+INSERT INTO [decEFFstato] ([decodifica],[codice]) VALUES ('Reso','L');
+
+CREATE TABLE [decEFFrich] (
+	[codice] [char] (1) NOT NULL ,
+	[decodifica] [varchar] (25) NULL 
+) ON [PRIMARY];
+GO
+
+INSERT INTO [decEFFrich] ([decodifica],[codice]) VALUES ('Non Pres','N');
+INSERT INTO [decEFFrich] ([decodifica],[codice]) VALUES ('Inserito','I');
+INSERT INTO [decEFFrich] ([decodifica],[codice]) VALUES ('Validato','V');
+INSERT INTO [decEFFrich] ([decodifica],[codice]) VALUES ('Richiesta Evasa','E');           
+

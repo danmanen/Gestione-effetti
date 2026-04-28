@@ -1,0 +1,14 @@
+<PUBLIC:COMPONENT id=NumEditBehavior>
+<PUBLIC:ATTACH EVENT="onkeypress" ONEVENT="inchar()" />
+<PUBLIC:METHOD NAME="" />
+<SCRIPT LANGUAGE="JScript">
+
+function inchar() {
+	//alert(event.keyCode);
+	if ((event.keyCode < 48 && event.keyCode != 44) || event.keyCode > 57) 	event.returnValue = false;
+} 	
+
+</SCRIPT>
+</PUBLIC:COMPONENT>
+
+

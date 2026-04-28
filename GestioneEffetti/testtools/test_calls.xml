@@ -1,0 +1,174 @@
+<root>
+	<call name="GIVEDISTINTEPRESENTAZ" type="M">
+		<r rc="0">01$0027$000$000$RIUG$20010402$    $00000000$LIT$000000080000000$S$A$N$</r>
+		<r rc="0">01$0032$000$000$RIUG$20010606$    $00000000$EUR$000000000000000$S$A$N$</r>
+		<r rc="0">01$0033$000$000$RIUG$20010608$    $00000000$LIT$000000020000000$S$A$N$</r>
+		<r rc="0">01$0034$000$000$RIUG$20010611$    $00000000$LIT$000000000000000$S$A$N$</r>
+		<r rc="0">01$0035$000$000$RIUG$20010611$    $00000000$LIT$000000000000000$S$A$N$</r>
+		<r rc="0">01$0017$000$000$RIUG$20010219$    $00000000$LIT$000000000000000$S$C$N$</r>
+		<r rc="0">01$0018$000$000$RIUG$20010219$    $00000000$EUR$000000000000000$S$C$N$</r>
+		<r rc="0">01$0019$000$000$RIUG$20010219$    $00000000$EUR$000000170000000$S$C$N$</r>
+		<r rc="0">01$0020$000$000$RIUG$20010219$    $00000000$LIT$000000030000000$S$C$N$</r>
+		<r rc="0">01$0026$000$000$RIUG$20010330$    $00000000$LIT$000000000000000$S$C$N$</r>	
+	</call>
+	<call name="GIVEBANCHEPRES" type="M">
+		<r rc="0">0567$0456$LIT$000000030000000$BANCA FARLOCCA, ROMA$una prima banca farlocca$777$</r>
+		<r rc="0">0555$0555$EUR$000000000000000$IST. BANCARIO TAROCCO, MILANO$una seconda banca farlocca$666$</r>
+		<r rc="0">0523$0111$LIT$000000000000000$CREDITO FASULLO, TORINO$una terza banca farlocca$121$</r>
+	</call>
+	
+	<call name="INSDISTINTAACCOMP" type="S">
+		<r rc="0">2001$99$</r>
+  </call>	
+	<call name="UPDDIVISADISTINTAEFFETTO" type="S">
+		<r rc="0"></r>
+  </call>	
+	
+	<call name="DELEFFETTIINDISTINTA" type="S">
+		<r rc="0"></r>
+  </call>	
+	<call name="DELDISTINTA" type="S">
+		<r rc="0"></r>
+  </call>
+
+	<call name="VERIFICADISTINTARESO" type="S">
+		<r rc="0">N$</r>
+  </call>
+	<call name="UPDEFFETTIINVIATI" type="S">
+		<r rc="0"></r>
+  </call>
+	<call name="UPDDISTINTACOMP" type="S">
+		<r rc="0"></r>                       
+  </call>
+	<call name="UPDDISTINTAINV" type="S">
+		<r rc="0"></r>                       
+  </call>
+
+	<call name="GIVEEFFETTIINDISTINTA" type="M">
+		<r rc="0">101$123$000003$CLIENTE FARLOCCO$001$001$0010010622467020$008$LIT$000000077000000$11111$22222$20010101$20010330$A$S$N$</r>
+		<r rc="0">101$123$000005$ALTRO CLIENTE$001$001$0010010622467025$009$LIT$000000055000000$11111$22222$20010101$20010330$B$S$S$</r>
+		<r rc="0">101$123$000004$CLIENTE INUTILE$001$001$0010010622467120$010$LIT$000000571000000$11111$22222$20010101$20010330$C$S$S$</r>
+  </call>
+
+	<call name="GIVEDISTINTA" type="S">
+		<r rc="0">101$123$000$000$RIUG$20010611$    $00000000$LIT$000000000000000$ $12321$56765$A$0000000$A$</r>
+  </call>
+
+	<call name="GIVEBANCAPRES" type="S">
+		<r rc="0">LIT$000000077000000$BANCA FARLOCCA$Questa banca e' popolata da sub-umani.$007$</r>
+  </call>
+  
+	<call name="EXISTURA" type="S">
+		<r rc="0">000$</r>
+  </call>
+  
+	<call name="GIVEURA" type="S">
+		<r rc="0">URA TAROCCA$via qualcosa$21021$nessun luogo$nessun luogo$NN$NN EE RM MI$</r>
+  </call>
+
+	<call name="DELRIGADISTINTA" type="S">
+		<r rc="0"></r>
+  </call>
+	<call name="UPDOUTDATIDISTINTA" type="S">
+		<r rc="0"></r>
+  </call>         
+
+	<call name="GIVEEFFETTO" type="S">                                   
+		<r rc="0">A$D$LIT$0000312315000000$321312$131231$12122001$12122007$0000666650000000$101$001$EUR$0000772315000012$0000444415000001$0000317775000110$0000000015000000$S$010$S$"
+  </r>
+  </call>         
+	
+  <call name="GIVEEFFOUTDISTPRES" type="M">
+		<r rc="0">001$001$0010010622467020$008$CLIENTE QUALSIASI$via firmatario$40309$localita' firmatario$comune firmatario$PR$000000055000000$12345$67890$20010330$20010517$</r>
+  </call>
+  <call name="GIVEEFFOUTDISTBRUC" type="M">
+		<r rc="0">001$001$0010010622467020$008$CLIENTE QUALSIASI$via firmatario$40309$localita' firmatario$comune firmatario$PR$000000055000000$12345$67890$20010330$20010517$</r>
+  </call>
+  
+	<call name="INSRIGADISTINTA" type="S">
+		<r rc="0"></r>
+  </call>         
+	<call name="UPDINDATIDISTINTA" type="S">
+		<r rc="0"></r>
+  </call>         
+
+	<call name="RICERCATRASSATO" type="M">
+  	<r rc="0">3456$ANTONIO TRASSATO$via Test 1$20030$paese di Test$comune di Test$MI$</r>
+		<r rc="0">3457$FRANCESCO TRASSATO$via Test 2$20230$paese dal nome molto lungo$comune dal nome molto lungo$MI$</r>
+		<r rc="0">3458$SIMONA TRASSATA$nome Lunghissimo di Via$10030$paese di Test$comune di Test$NA$</r>
+		<r rc="0">3459$MARIO TRASSATO$via a caso$22330$un paese$comune di Test 2 $RO$</r>
+  </call>         
+	<call name="RICERCATRASGEN" type="M">
+  	<r rc="0">001$3456$ANTONIO TRASSATO$via Test 1$20030$paese di Test$comune di Test$MI$</r>
+		<r rc="0">101$3457$FRANCESCO TRASSATO$via Test 2$20230$paese dal nome molto lungo$comune dal nome molto lungo$MI$</r>
+		<r rc="0">001$3458$SIMONA TRASSATA$nome Lunghissimo di Via$10030$paese di Test$comune di Test$NA$</r>
+		<r rc="0">101$3459$MARIO TRASSATO$via a caso$22330$un paese$comune di Test 2 $RO$</r>
+  </call>         
+
+	<call name="GIVETRASSATO" type="S">
+		<r rc="0">FRANCESCO TRASSATO$via Test 2$20230$paese dal nome molto lungo$comune dal nome molto lungo$MI$</r>
+  </call>         
+  
+  <call name="GIVEEFFETTITRASSATO" type="M">
+		<r rc="0">015$0010010622467020$008$A$LIT$000000055000000$20011224$20070520$A$S$NOME CLIENTE$S$</r>
+  </call>
+  
+ 	<call name="GIVEPRATICA" type="S">
+		<r rc="0">FRANCESCO TRASSATO$via Test 2$20230$paese dal nome molto lungo$comune dal nome molto lungo$MI$0575341267$S$</r>
+  </call>         
+ 	<call name="GIVEPRATICAUFFICIO" type="S">
+		<r rc="0">FRANCESCO TRASSATO$via Test 2$20230$paese dal nome molto lungo$comune dal nome molto lungo$MI$0575341267$S$</r>
+  </call>         
+
+ 	<call name="GIVEDATICONTRATTO" type="S">
+		<r rc="0">20011224$000001055000022$19$00000034000001$0120001$0620401$20040924$0012$</r>
+  </call>         
+  
+  <call name="GIVEEFFETTIPRATICA" type="M">
+		<r rc="0">008$A$LIT$000000055000000$20011224$20061224$A$S$S$001$00456$LUIGI TRASSATO$</r>
+		<r rc="0">011$B$LIT$000020055000000$20011224$20061224$B$S$S$001$00456$LUIGI TRASSATO$</r>
+		<r rc="0">007$C$EUR$000000355000000$20011224$20061224$C$S$S$001$00456$LUIGI TRASSATO$</r>
+		<r rc="0">021$D$LIT$000000050000100$20011224$20061224$D$S$S$001$00456$LUIGI TRASSATO$</r>
+		<r rc="0">007$C$EUR$000000355000000$20011224$20061224$E$S$S$001$00456$LUIGI TRASSATO$</r>
+		<r rc="0">021$D$LIT$000000050000100$20011224$20061224$F$S$S$001$00456$LUIGI TRASSATO$</r>
+		<r rc="0">007$C$EUR$000000355000000$20011224$20061224$G$S$S$001$00456$LUIGI TRASSATO$</r>
+		<r rc="0">021$D$LIT$000000050000100$20011224$20061224$H$S$S$001$00456$LUIGI TRASSATO$</r>
+		<r rc="0">007$C$EUR$000000355000000$20011224$20061224$I$S$S$001$00456$LUIGI TRASSATO$</r>
+		<r rc="0">007$C$EUR$000000355000000$20011224$20061224$L$S$S$001$00456$LUIGI TRASSATO$</r>
+  </call>
+
+ 	<call name="GIVEPRATICHECLIENTE" type="M">
+		<r rc="0">001$015$00101578327193766$0015$MARIO CLIENTE$</r>
+		<r rc="0">001$056$00101531233231231$0016$LUIGI CLIENTE$</r>
+		<r rc="0">101$017$00101578332131231$0516$GERONIMO CLIENTE$</r>
+		<r rc="0">101$115$00101578312312313$0125$LUIGI CATAMARANO$</r>
+  </call>         
+
+ 	<call name="GIVEPRATICHECLIENTEUFFICIO" type="M">
+		<r rc="1"></r>
+  </call>         
+
+ 	<call name="GIVEPRATICHETRASSATO" type="M">
+		<r rc="0">001$015$00101578327193766$0015$MARIO CLIENTE$</r>
+		<r rc="0">001$056$00101531233231231$0016$LUIGI CLIENTE$</r>
+		<r rc="0">101$017$00101578332131231$0516$GERONIMO CLIENTE$</r>
+		<r rc="0">101$115$00101578312312313$0125$LUIGI CATAMARANO$</r>
+  </call>         
+
+ 	<call name="GIVEPRATICHETRASSATOUFFICIO" type="M">
+		<r rc="0">101$115$00101578327193766$0015$MARIO CLIENTE UFFICO$</r>
+		<r rc="0">101$256$00101531233231231$0016$LUIGI CLIENTE UFFICIO$</r>
+		<r rc="0">101$317$00101578332131231$0516$GERONIMO CLIENTE UFFICIO$</r>
+		<r rc="0">101$415$00101666666666666$0125$LUIGI CATAMARANO UFFICIO$</r>
+		<r rc="0">101$415$00101777777777777$0125$LUIGI CATAMARANO UFFICIO$</r>
+  </call>         
+
+ 	<call name="UPDEFFETTORESO" type="S">
+		<r rc="0"></r>
+  </call>         
+
+ 	<call name="UPDEFFETTOSTORNO" type="S">
+		<r rc="0"></r>
+  </call>         
+
+</root>
